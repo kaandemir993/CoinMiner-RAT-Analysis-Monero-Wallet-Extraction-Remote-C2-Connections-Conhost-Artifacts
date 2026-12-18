@@ -1,0 +1,2 @@
+# CoinMiner-RAT-Analysis-Masqueraded-tor.exe-Proxy-SupportXMR-Wallet-Leak-Clipboard-Remote-Session-
+Behavioral, network, and memory analysis of a hybrid CoinMiner &amp; RAT masquerading as "Windows Update Helper," uncovering a fake tor.exe SOCKS5 proxy chain (127.0.0.1:9050), Stratum mining pool traffic (supportxmr.com) with Monero wallet extraction, and conhost.exe clipboard/remote session API artifacts.
